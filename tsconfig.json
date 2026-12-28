@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ESNext", "module": "ESNext", "moduleResolution": "bundler",
+    "jsx": "react-jsx", "strict": true, "noEmit": true, "skipLibCheck": true,
+    "types": ["vite/client"], "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "paths": { "stills": ["./src/index.ts"], "stills/3d": ["./src/scene/kit.ts"] }
+  },
+  "include": ["src", "posts", "brand", "vite.config.ts"]
+}
